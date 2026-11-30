@@ -1,0 +1,19 @@
+/*
+Theme Name: SignLight
+Theme URI: https://example.com/signlight
+Author: Your Name
+Description: アクセシビリティを重視した手話団体・ろう協会向けのブロックテーマ。
+Version: 0.1.0
+Requires at least: 6.5
+Tested up to: 6.8
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: signlight
+*/
+
+/* キーボード操作時のフォーカスリングを見やすく維持 */
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}

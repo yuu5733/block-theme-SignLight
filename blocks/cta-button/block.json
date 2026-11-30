@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/wp/block.json",
+  "apiVersion": 3,
+  "name": "signlight/cta-button",
+  "version": "0.1.0",
+  "title": "案内ボタン",
+  "category": "widgets",
+  "icon": "button",
+  "description": "申し込みや連絡先ページへ誘導するボタンを表示します。",
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": "詳細・申し込みはこちら"
+    },
+    "url": {
+      "type": "string",
+      "default": "#"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "render": "file:./render.php"
+}
