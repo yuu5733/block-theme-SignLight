@@ -10,15 +10,28 @@ define( 'SIGNLIGHT_URI', get_template_directory_uri() );
 function signlight_setup(): void {
 	add_theme_support( 'wp-block-styles' );
 	add_theme_support( 'editor-styles' );
-	add_editor_style( 'style.css' );
+
+	add_editor_style(
+		array(
+			'assets/css/kiso.css',
+			'style.css',
+		)
+	);
 }
 add_action( 'after_setup_theme', 'signlight_setup' );
 
 function signlight_enqueue_assets(): void {
 	wp_enqueue_style(
+		'signlight-kiso',
+		SIGNLIGHT_URI . '/assets/css/kiso.css',
+		array(),
+		SIGNLIGHT_VERSION
+	);
+
+	wp_enqueue_style(
 		'signlight-style',
 		get_stylesheet_uri(),
-		array(),
+		array( 'signlight-kiso' ),
 		SIGNLIGHT_VERSION
 	);
 }
